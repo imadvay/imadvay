@@ -20,4 +20,4 @@ Python · JavaScript · C# · React · Node · Unity · NumPy · scikit-learn ·
 
 ### ~ contact
 
-realadvay@gmail.com
+https://t.me/imadvay
